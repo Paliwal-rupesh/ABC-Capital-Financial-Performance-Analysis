@@ -1,4 +1,4 @@
-# 📊 ABC Corp: Enterprise Financial Intelligence Dashboard
+# 📊 ABC Capital: Enterprise Financial Intelligence Dashboard
 
 A dynamic, interactive Power BI dashboard built to analyze company financial performance, covering revenue, profitability, budget vs actual variance, cash flow, scenario forecasting, and department-wise results.
 
@@ -6,7 +6,7 @@ A dynamic, interactive Power BI dashboard built to analyze company financial per
 
 ## 📝 Short Description / Purpose
 
-The ABC Corp Financial Performance Dashboard is a 6-page Power BI report that helps finance teams and management track key financial KPIs, compare actual results against budget, and forecast outcomes under different business scenarios. It is intended for finance analysts, department heads, and business leaders who need a single, interactive view of company performance to support faster, data-driven decisions.
+The ABC Capital Financial Performance Dashboard is a 6-page Power BI report that helps finance teams and management track key financial KPIs, compare actual results against budget, and forecast outcomes under different business scenarios. It is intended for finance analysts, department heads, and business leaders who need a single, interactive view of company performance to support faster, data-driven decisions.
 
 ---
 
@@ -102,23 +102,23 @@ To deliver an interactive financial reporting tool that:
 ## 🖼️ Screenshots / Demos
 
 ### Executive Summary
-![Executive Summary]([images/executive_summary.png)](https://github.com/Paliwal-rupesh/ABC-Capital-Financial-Performance-Analysis/blob/main/ABC%20Capital%20%20Executive%20Summary.jpg)
+![Executive Summary](ABC%20Capital%20Executive%20Summary.jpg)
 
 ### Dynamic P&L Statement
-![Dynamic P&L Statement](ABC Capital Dynamic P&L Statement.png)
+![Dynamic P&L Statement](ABC%20Capital%20Dynamic%20P%26L%20Statement.png)
 
-### Scenario & Forecasting
-![Scenario & Forecasting](images/scenario_forecasting.png)
+### Scenario & Forecasting Analysis
+![Scenario & Forecasting Analysis](ABC%20Capital%20Scenario%20and%20Forecasting%20Analysis.png)
 
-### Cash Flow Dashboard
-![Cash Flow Dashboard](images/cash_flow.png)
+### Cash Flow Analysis
+![Cash Flow Analysis](ABC%20Capital%20Cashflow%20Analysis.png)
 
-### Department Performance
-![Department Performance](images/department_performance.png)
+### Department Performance Analysis
+![Department Performance Analysis](ABC%20Capital%20Department%20Performance%20Analysis.png)
 
 ---
 
 ## 📁 Repository Files
-- `Financial_Performance_Analysis_Project.pbix`: Power BI report file
-- `images/`: dashboard screenshots
+- Power BI report file (`.pbix`)
+- Dashboard screenshots (`.jpg` / `.png`)
 - `README.md`: project documentation
