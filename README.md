@@ -119,6 +119,6 @@ To deliver an interactive financial reporting tool that:
 ---
 
 ## 📁 Repository Files
-- Power BI report file (`.pbix`)
+- Power BI report file (`ABC Capital Financial Performance Analysis Project.pbix`)
 - Dashboard screenshots (`.png`)
 - `README.md`: project documentation
