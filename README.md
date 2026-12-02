@@ -105,7 +105,7 @@ To deliver an interactive financial reporting tool that:
 ![Executive Summary]([images/executive_summary.png)](https://github.com/Paliwal-rupesh/ABC-Capital-Financial-Performance-Analysis/blob/main/ABC%20Capital%20%20Executive%20Summary.jpg)
 
 ### Dynamic P&L Statement
-![Dynamic P&L Statement](images/pnl_statement.png)
+![Dynamic P&L Statement](ABC Capital Dynamic P&L Statement.png)
 
 ### Scenario & Forecasting
 ![Scenario & Forecasting](images/scenario_forecasting.png)
