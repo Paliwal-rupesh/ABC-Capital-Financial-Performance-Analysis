@@ -102,7 +102,7 @@ To deliver an interactive financial reporting tool that:
 ## 🖼️ Screenshots / Demos
 
 ### Executive Summary
-![Executive Summary](ABC%20Capital%20Executive%20Summary.png)
+![Executive Summary](https://github.com/Paliwal-rupesh/ABC-Capital-Financial-Performance-Analysis/blob/main/ABC%20Capital%20Executive%20Summary.png?raw=true)
 
 ### Dynamic P&L Statement
 ![Dynamic P&L Statement](ABC%20Capital%20Dynamic%20P%26L%20Statement.png)
