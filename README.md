@@ -92,17 +92,43 @@ To deliver an interactive financial reporting tool that:
 - **Cash Management:** The waterfall and closing cash views show where cash is generated and used.
 - **Strategic Planning:** Scenario analysis helps estimate the impact of growth, inflation, and tax changes before decisions are made.
 
-**Key findings:** *(replace with your own results)*
-- [Top-performing department and its profit / margin]
-- [Largest budget variance and the line item behind it]
-- [Cash flow trend and closing cash position]
+### 🔹 Key Findings & Analysis
+
+**Overall Performance (Executive Summary)**
+- Total revenue was **12.63bn**, with **EBITDA of 5.7bn**, **net profit of 4.52bn**, and a **net margin of 35.82%**.
+- Revenue grew every year: **3.7bn (2022) → 4.2bn (2023) → 4.7bn (2024)**, about **13.5% growth in 2023** and **12% in 2024**, roughly **27% over the full period**.
+- Free cash flow stood at **312.92M**, so the company converts profit into cash at a much lower rate than its high margin suggests.
+- Actual vs budget is almost evenly split (**4.48bn actual vs 4.53bn budget variance**), which points to results landing close to plan.
+- Across the Sales, R&D, Operations, and Marketing budget table, **Sales (-6.27M) and R&D (-6.11M)** carry the largest totals, so they are the biggest areas to watch.
+
+**Cash Flow**
+- Operating cash flow was **+32.43M**, partly offset by **investing (-16.85M)** and **financing (-3.55M)**, giving a **closing cash balance of 12.03M** from a zero opening balance.
+- Cumulative cash flow was negative through the first half of 2022 (low of **-1.7M in Q2 2022**), then rose steadily to **10.8M by Q4 2023** and **12.0M by Q4 2024**.
+- There was a temporary dip in Q1 2023 (from 10.8M to 9.8M), which shows some seasonality or timing effects in cash movements.
+- **Investing** is the largest cash outflow, showing the business is putting a large share of operating cash into capital spending.
+
+**Department Performance**
+- **Sales is the top department** by profitability and contribution margin, followed closely by Marketing and Legal.
+- **HR has the lowest profitability and contribution margin**, though the gap between departments is narrow.
+- **Operations has the highest salary cost**, followed by Sales and IT, so headcount cost is concentrated in a few departments.
+- CapEx is spread across all departments, with no single department taking a dominant share.
+
+**Scenario & Forecasting**
+- The scenario projects **revenue of 13.89bn**, about **10% above actual (12.63bn)**, and scenario EBITDA is higher than actual in every year.
+- Scenario **net profit (4.29bn) is about 5% lower than actual (4.52bn)** even though revenue is higher, which shows that the assumed expense inflation and tax rate cut into profit more than the revenue growth adds.
+- **Scenario cash flow is negative (-221.01M)**, so the assumed growth would need extra funding or tighter cost control.
+
+**Recommendations**
+- Keep investing in Sales, the strongest performer, but review the cost structure of high-salary departments such as Operations.
+- Build cost controls into any growth plan, since higher revenue alone does not protect profit under inflation.
+- Monitor cash flow closely, as free cash flow and the negative scenario cash flow suggest limited cash headroom compared with profit.
 
 ---
 
 ## 🖼️ Screenshots / Demos
 
 ### Executive Summary
-![Executive Summary](ABC%20Capital%20%20Executive%20Summary.png)
+![Executive Summary](ABC%20Capital%20Executive%20Summary.png)
 
 ### Dynamic P&L Statement
 ![Dynamic P&L Statement](ABC%20Capital%20Dynamic%20P%26L%20Statement.png)
@@ -119,6 +145,6 @@ To deliver an interactive financial reporting tool that:
 ---
 
 ## 📁 Repository Files
-- Power BI report file (`ABC Capital Financial Performance Analysis Project.pbix`)
+- Power BI report file (`.pbix`)
 - Dashboard screenshots (`.png`)
 - `README.md`: project documentation
