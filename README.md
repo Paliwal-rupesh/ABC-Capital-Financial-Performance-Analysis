@@ -102,23 +102,23 @@ To deliver an interactive financial reporting tool that:
 ## 🖼️ Screenshots / Demos
 
 ### Executive Summary
-![Executive Summary](ABC%20Capital%20Executive%20Summary.jpg)
+![Executive Summary](ABC%20Capital%20Executive%20Summary.png)
 
 ### Dynamic P&L Statement
 ![Dynamic P&L Statement](ABC%20Capital%20Dynamic%20P%26L%20Statement.png)
 
-### Scenario & Forecasting Analysis
-![Scenario & Forecasting Analysis](ABC%20Capital%20Scenario%20and%20Forecasting%20Analysis.png)
-
 ### Cash Flow Analysis
 ![Cash Flow Analysis](ABC%20Capital%20Cashflow%20Analysis.png)
 
-### Department Performance Analysis
-![Department Performance Analysis](ABC%20Capital%20Department%20Performance%20Analysis.png)
+### Department Performance
+![Department Performance](ABC%20Capital%20Department%20Performance%20Analysis.png)
+
+### Scenario & Forecasting Analysis
+![Scenario & Forecasting Analysis](ABC%20Capital%20Scenario%20and%20Forecasting%20Analysis.png)
 
 ---
 
 ## 📁 Repository Files
 - Power BI report file (`.pbix`)
-- Dashboard screenshots (`.jpg` / `.png`)
+- Dashboard screenshots (`.png`)
 - `README.md`: project documentation
