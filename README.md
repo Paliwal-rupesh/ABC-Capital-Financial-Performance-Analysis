@@ -1,4 +1,3 @@
-# ABC-Capital-Financial-Performance-Analysis
 # ABC Corp - Financial Performance Analysis (Power BI)
 
 ## Overview
